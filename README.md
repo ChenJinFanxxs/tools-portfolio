@@ -16,7 +16,7 @@ npm run build
 npm run preview
 ```
 
-构建结果位于 `dist/`。当前 Vite 配置的部署基础路径为 `/CCCCde/`；若修改仓库名称或部署目录，需要同步调整 `vite.config.js` 中的 `base`。
+构建结果位于 `dist/`。当前 Vite 配置的部署基础路径为 `/tools-portfolio/`；若修改仓库名称或部署目录，需要同步调整 `vite.config.js` 中的 `base`。
 
 ## 目录
 
